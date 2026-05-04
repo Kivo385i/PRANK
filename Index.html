@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>System Check</title>
+
+<style>
+body{
+background:red;
+color:white;
+font-family:Arial;
+text-align:center;
+padding-top:50px;
+}
+
+img{
+width:250px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Systemprüfung läuft...</h1>
+
+<img src="virus.jpg">
+
+<p id="text">Scanne Dateien...</p>
+
+<h2 id="percent">0%</h2>
+
+<script>
+
+let i = 0;
+
+let interval = setInterval(function(){
+
+i++
+document.getElementById("percent").innerText = i + "%"
+
+if(i == 100){
+clearInterval(interval)
+document.getElementById("text").innerText = "😂 War nur Spaß!"
+}
+
+}, 50)
+
+</script>
+
+</body>
+</html>
